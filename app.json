@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Menstribe Shop Mobile Ordering Application",
+    "slug": "menstribe_shop_mobile_ordering_application",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/menstribe_logo.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/menstribe_logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.menstribeshop.mobileordering"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/menstribe_logo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.menstribeshop",
+      "softwareKeyboardLayoutMode": "resize"
+    },
+    "web": {
+      "favicon": "./assets/menstribe_logo.png"
+    },
+    "scheme": "menstribeshopmobileordering",
+    "extra": {
+      "eas": {
+        "projectId": "32251f76-d9ac-48df-98c9-21bbd6fff95b"
+      }
+    },
+    "owner": "miziel",
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}

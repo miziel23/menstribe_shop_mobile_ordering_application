@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_log">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="50dp"
+        android:gravity="center_horizontal">
+
+        <!-- Toggle buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:orientation="horizontal"
+            android:background="@drawable/toggle_background"
+            android:padding="4dp"
+            android:layout_marginBottom="15dp"
+            android:layout_marginTop="1dp">
+
+            <Button
+                android:id="@+id/btnSignUp"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:text="SIGN UP"
+                android:background="@android:color/transparent"
+                android:textColor="#FFFFFF"/>
+
+            <Button
+                android:id="@+id/btnSignIn"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:text="SIGN IN"
+                android:background="@drawable/toggle_selected"
+                android:textColor="#2F6B4F"/>
+        </LinearLayout>
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="WELCOME TO MENSTRIBE"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginBottom="25dp"/>
+
+        <!-- Google Sign-In -->
+        <Button
+            android:id="@+id/btnGoogle"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginBottom="15dp"
+            android:layout_marginTop="50dp"
+            android:background="@drawable/button_background"
+            android:drawableStart="@drawable/ic_google"
+            android:text="CONTINUE WITH GOOGLE"
+            android:textColor="#439B6F" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="──────────────  or  ──────────────"
+            android:textColor="#439B6F"
+            android:layout_marginBottom="15dp"/>
+
+        <!-- Email -->
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Email"
+            android:drawableEnd="@drawable/ic_email"
+            android:background="@drawable/input_background"
+            android:padding="12dp"
+            android:textColor="#439B6F"
+            android:textColorHint="#439B6F"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Password -->
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Password"
+            android:drawableEnd="@drawable/ic_eye"
+            android:inputType="textPassword"
+            android:background="@drawable/input_background"
+            android:padding="12dp"
+            android:textColor="#439B6F"
+            android:textColorHint="#439B6F"
+            android:layout_marginBottom="15dp"/>
+
+        <!-- Remember Me & Forgot Password (fixed) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <CheckBox
+                android:id="@+id/checkboxRemember"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Remember me"
+                android:textColor="#439B6F"/>
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1" />
+
+            <TextView
+                android:id="@+id/forgotPassword"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Forgot Password?"
+                android:textColor="#439B6F"/>
+        </LinearLayout>
+
+        <!-- Sign In Button -->
+        <Button
+            android:id="@+id/btnSignInSubmit"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="SIGN IN"
+            android:textColor="#439B6F"
+            android:background="@drawable/button_background"
+            android:layout_marginBottom="15dp"/>
+
+        <!-- Brand -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MENSTRIBE"
+            android:textColor="#439B6F"
+            android:textSize="40sp"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="P R O F E S S I O N A L"
+            android:textColor="#439B6F"
+            android:textSize="20sp"
+            android:gravity="center"/>
+    </LinearLayout>
+</ScrollView>

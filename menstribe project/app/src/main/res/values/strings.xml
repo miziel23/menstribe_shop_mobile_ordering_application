@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">mentribe</string>
+    <string name="menstribe_logo">Menstribe Logo</string>
+    <string name="home">Home</string>
+    <string name="search">Search</string>
+    <string name="notifications">Notifications</string>
+    <string name="profile">Profile</string>
+    <string name="sign_up">SIGN UP</string>
+    <string name="already_have_an_account_sign_in">Already have an account? sign in</string>
+    <string name="verification_code">Verification Code</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="password">Password</string>
+    <string name="email">Email</string>
+    <string name="username">Username</string>
+</resources>
